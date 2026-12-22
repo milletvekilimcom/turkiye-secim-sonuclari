@@ -1,5 +1,10 @@
 # Türkiye milletvekili genel seçimleri • İl bazında sonuçlar
 
+**Turkish parliamentary election results by province (2002–2023)**  
+This dataset covers seven parliamentary elections across all 81 provinces of Türkiye.  
+Compare party vote totals, turnout and seats using the [combined CSV](tum-iller.csv) or [individual province files](iller/).  
+[Milletvekilim.com](https://milletvekilim.com/acik-veri) compiled the data from [Supreme Election Council (YSK) records](kaynaklar.csv) and shares it under [CC BY 4.0](LICENSE).
+
 Kaynak: milletvekilim.com
 
 [Milletvekilim](https://milletvekilim.com) seçim arşivindeki Yüksek Seçim Kurulu (YSK) tablolarından derlenmiştir. 81 il, 7 seçim ve 567 il–seçim kaydı içerir.

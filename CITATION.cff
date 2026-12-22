@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as shown below."
+type: dataset
+title: "Türkiye milletvekili genel seçimleri — İl bazında sonuçlar (2002–2023)"
+authors:
+  - name: "Milletvekilim.com"
+    website: "https://milletvekilim.com"
+url: "https://github.com/milletvekilimcom/turkiye-secim-sonuclari"
+license: CC-BY-4.0
